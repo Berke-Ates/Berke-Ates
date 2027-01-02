@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Berke Ates' GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 21, Total Commits  : 15113, Total PRs: 307, Total PRs Merged: 219, Total Issues: 31, Contributed to (last year): 14</desc>
+        <desc id="descId">Total Stars Earned: 21, Total Commits  : 15107, Total PRs: 307, Total PRs Merged: 219, Total Issues: 31, Contributed to (last year): 14</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 74.91626376942217;
+        stroke-dashoffset: 74.91626869551283;
       }
     }
   
